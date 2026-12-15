@@ -1,3 +1,4 @@
+package src;
 public class cs_course extends course{
     
     public cs_course(){
